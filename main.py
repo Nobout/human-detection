@@ -13,6 +13,13 @@ from PySide6.QtWidgets import QApplication
 from ui import MainWindow
 
 
+def get_base_dir() -> Path:
+    """Retourne le dossier racine de l'application (script .py ou exécutable .exe)."""
+    if getattr(sys, "frozen", False):
+        return Path(sys.executable).resolve().parent
+    return Path(__file__).resolve().parent
+
+
 def main() -> int:
     QApplication.setHighDpiScaleFactorRoundingPolicy(
         Qt.HighDpiScaleFactorRoundingPolicy.PassThrough
@@ -21,7 +28,13 @@ def main() -> int:
     app = QApplication(sys.argv)
     app.setApplicationName("Human Detection Realtime")
 
-    model_path = Path(__file__).resolve().parent / "yolo26x.pt"
+    model_path = get_base_dir() / "yolo26x.pt"
+    if not model_path.is_file():
+        print(
+            f"[AVERTISSEMENT] Modèle introuvable à l'emplacement attendu : {model_path}",
+            file=sys.stderr,
+        )
+
     window = MainWindow(model_path=model_path)
     window.showMaximized()
 
