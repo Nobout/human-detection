@@ -1,0 +1,16 @@
+# Installer PyTorch CUDA en priorité (GPU NVIDIA) :
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+# (ou sans --index-url pour la version CPU uniquement)
+#
+# Note importante : ultralytics installe opencv-python par dépendance ;
+# après installation, désinstallez opencv-python puis réinstallez opencv-python-headless
+# afin d'éviter tout conflit Qt avec PySide6 :
+#   pip uninstall -y opencv-python
+#   pip install --force-reinstall --no-deps opencv-python-headless
+
+PySide6>=6.8.0
+ultralytics>=8.4.0
+opencv-python-headless>=4.10.0
+dxcam>=0.3.0
+torch>=2.7.0
+torchvision>=0.22.0

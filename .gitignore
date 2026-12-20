@@ -1,0 +1,54 @@
+# Environnements virtuels Python
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Caches et bytecode Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Packaging et build PyInstaller
+build/
+dist/
+*.spec
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+share/python-wheels/
+
+# Modèles IA lourds et sorties d'inférence
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.pb
+*.safetensors
+runs/
+
+# Variables d'environnement et journaux
+.env
+.env.*
+*.log
+
+# IDE et éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Fichiers système Windows / macOS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
