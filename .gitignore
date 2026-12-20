@@ -46,7 +46,7 @@ runs/
 *.swo
 *~
 
-# Fichiers système Windows / macOS
+# Fichiers système Windows
 Thumbs.db
 ehthumbs.db
 Desktop.ini

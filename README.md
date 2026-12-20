@@ -24,7 +24,7 @@ Application Windows qui détecte les humains en temps réel par IA sur un flux v
 ## Prérequis
 
 - **Système** : Windows uniquement (Windows 10/11 64 bits)
-- **Matériel** : carte graphique **Nvidia recommandée** pour la fluidité en temps réel (fonctionne aussi sur CPU)
+- **Matériel** : carte graphique **Nvidia recommandée** pour la fluidité (fonctionne aussi sur CPU)
 - **Pilotes** : pilotes Nvidia à jour si vous utilisez l'accélération CUDA
 
 ## Installation et lancement (depuis le code source)
